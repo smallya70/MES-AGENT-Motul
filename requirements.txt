@@ -1,0 +1,11 @@
+pandas
+openpyxl
+numpy
+streamlit==1.55.0
+langchain
+langchain-openai
+langgraph
+openai
+matplotlib
+seaborn
+scikit-learn

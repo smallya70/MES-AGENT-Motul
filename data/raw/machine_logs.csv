@@ -1,0 +1,5 @@
+﻿machine_id,timestamp,status,downtime_reason,cycle_time
+M101,08:00,Running,,45
+M101,09:10,Stopped,Tool Change,
+M101,09:30,Running,,40
+M102,09:20,Stopped,Material Shortage,

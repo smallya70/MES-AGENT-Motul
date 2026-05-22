@@ -1,0 +1,4 @@
+﻿order_id,product_id,quantity,machine_id,start_time,end_time,status
+O1001,P100,50,M101,2026-03-16 08:00,2026-03-16 10:00,Running
+O1002,P200,30,M102,2026-03-16 09:00,2026-03-16 11:00,Planned
+O1003,P300,20,M103,2026-03-16 10:00,2026-03-16 12:00,Completed

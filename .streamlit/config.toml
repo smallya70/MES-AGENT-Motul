@@ -1,0 +1,9 @@
+[server]
+headless = true
+address = "localhost"
+port = 8501
+runOnSave = false
+
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false

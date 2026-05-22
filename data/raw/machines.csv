@@ -1,0 +1,4 @@
+﻿machine_id,machine_type,capacity,location
+M101,CNC,100,Plant1
+M102,Drill,80,Plant1
+M103,Lathe,90,Plant2
